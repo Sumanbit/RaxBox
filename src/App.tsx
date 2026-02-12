@@ -1,19 +1,15 @@
-import Hero from './components/Hero';
-import Journey from './components/Journey';
-import Poem from './components/Poem';
-import Timeline from './components/Timeline';
-import Tribute from './components/Tribute';
+import HeroSection from './components/HeroSection';
+import SocialLinks from './components/SocialLinks';
 import Footer from './components/Footer';
+import FloatingWhatsApp from './components/FloatingWhatsApp';
 
 function App() {
   return (
-    <div className="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900">
-      <Hero />
-      <Journey />
-      <Poem />
-      <Timeline />
-      <Tribute />
+    <div className="min-h-screen bg-gradient-to-b from-amber-50 via-white to-red-50">
+      <HeroSection />
+      <SocialLinks />
       <Footer />
+      <FloatingWhatsApp />
     </div>
   );
 }
